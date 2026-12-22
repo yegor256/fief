@@ -28,7 +28,7 @@ Gem::Specification.new do |s|
   s.add_dependency('loog', '~>0.2')
   s.add_dependency('nokogiri', '~>1.10')
   s.add_dependency('obk', '0.3.0')
-  s.add_dependency('octokit', '~>4.0')
+  s.add_dependency('octokit', '~>10.0')
   s.add_dependency('rainbow', '~>3.0')
   s.add_dependency('slop', '~>4.4')
 end
