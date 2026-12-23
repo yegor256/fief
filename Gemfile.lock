@@ -52,7 +52,7 @@ GEM
     diff-lcs (2.1.0)
     differ (0.1.2)
     ellipsized (0.3.0)
-    erb (6.0.7)
+    erb (6.1.0)
     faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
@@ -98,11 +98,11 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.2.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
