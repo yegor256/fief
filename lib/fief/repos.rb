@@ -47,6 +47,7 @@ class Fief::Repos
         repos << mask
       end
     end
+    repos.uniq!(&:downcase)
     repos.reject do |repo|
       if @opts[:exclude] && @opts[:exclude].any? { |m| Fief::Mask.new(m).matches?(repo) }
         @loog.debug("Excluding #{repo} due to --exclude")
